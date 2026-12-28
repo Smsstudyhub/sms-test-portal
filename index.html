@@ -3836,11 +3836,23 @@
             },
 
             init() {
-                const form = document.getElementById("registrationForm");
-                if (form) {
-                    form.addEventListener("submit", (e) => this.handleRegistrationSubmit(e));
-                }
-            },
+    const form = document.getElementById("registrationForm");
+    if (form) {
+        form.addEventListener("submit", (e) => this.handleRegistrationSubmit(e));
+    }
+
+    // शुरुआती स्टेप को ब्राउज़र हिस्ट्री में जोड़ें
+    history.replaceState({ step: 1 }, "", "#step-1");
+
+    // मोबाइल बैक बटन दबाने पर पिछला स्टेप दिखाएँ
+    window.addEventListener("popstate", (e) => {
+        if (e.state && e.state.step) {
+            this.goToStep(e.state.step, false);
+        } else {
+            this.goToStep(1, false);
+        }
+    });
+},
 
             showToast(msg, type = "info") {
                 const box = document.getElementById("toastBox");
@@ -3860,16 +3872,21 @@
                 this._toastTimer = setTimeout(() => box.classList.add("hidden"), 3200);
             },
 
-            goToStep(stepNum) {
-                this.state.step = stepNum;
-                for (let i = 1; i <= 6; i++) {
-                    const sec = document.getElementById(`step-${i}`);
-                    if (sec) sec.classList.toggle("hidden", i !== stepNum);
-                }
-                const indicator = document.getElementById("stepIndicatorText");
-                if (indicator) indicator.textContent = this.stepLabels[stepNum] || "";
-                window.scrollTo({ top: 0, behavior: "smooth" });
-            },
+            goToStep(stepNum, addToHistory = true) {
+    this.state.step = stepNum;
+    for (let i = 1; i <= 6; i++) {
+        const sec = document.getElementById(`step-${i}`);
+        if (sec) sec.classList.toggle("hidden", i !== stepNum);
+    }
+    const indicator = document.getElementById("stepIndicatorText");
+    if (indicator) indicator.textContent = this.stepLabels[stepNum] || "";
+    window.scrollTo({ top: 0, behavior: "smooth" });
+
+    // हर स्टेप बदलने पर हिस्ट्री में सेव करें
+    if (addToHistory) {
+        history.pushState({ step: stepNum }, "", `#step-${stepNum}`);
+    }
+},
 
             // ---- STEP 1: REGISTRATION ----
             selectClass(cls) {
