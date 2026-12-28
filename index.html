@@ -10205,6 +10205,10 @@
                 document.getElementById("resPercent").textContent = scorePercent;
 
                 this.goToStep(6);
+                this.goToStep(6);
+                if (window.MathJax && MathJax.typesetPromise) {
+                    MathJax.typesetPromise();
+                }
 
                 // Save result payload to Google Sheet
                 const payload = {
