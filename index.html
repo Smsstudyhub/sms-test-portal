@@ -9861,7 +9861,7 @@
 
                 document.getElementById("quizCounter").textContent = `प्रश्न ${idx + 1} / ${total}`;
                 document.getElementById("qNumberBadge").textContent = idx + 1;
-                document.getElementById("questionText").textContent = qObj.question;
+                document.getElementById("questionText").innerHTML = qObj.question;
 
                 const pct = Math.round(((idx + 1) / total) * 100);
                 document.getElementById("quizProgressBar").style.width = `${pct}%`;
@@ -9893,6 +9893,9 @@
                 document.getElementById("nextBtn").classList.toggle("hidden", isLast);
                 document.getElementById("submitBtnBottom").classList.toggle("hidden", !isLast);
                 this.renderPalette();
+                if (window.MathJax && MathJax.typesetPromise) {
+                    MathJax.typesetPromise();
+                }
             },
 
             selectOption(optIdx) {
