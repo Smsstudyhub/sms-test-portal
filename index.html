@@ -2196,7 +2196,479 @@
                             }
                         ],
                         chapters: {},
-                        modelPapers: {}
+                        modelPapers: {"Model Set 1": [
+  {
+    question: "यदि $f(x) = \\frac{4x+3}{6x-4}$, $x \\neq \\frac{2}{3}$, तो $(f \\circ f)(x) =$",
+    options: ["$x$", "$2x-3$", "$\\frac{4x-6}{3x+4}$", "इनमें से कोई नहीं"],
+    correct: 0,
+    explanation: "$f(f(x)) = \\frac{4(\\frac{4x+3}{6x-4})+3}{6(\\frac{4x+3}{6x-4})-4} = \\frac{16x+12+18x-12}{24x+18-24x+16} = \\frac{34x}{34} = x$।"
+  },
+  {
+    question: "यदि $f\\left(x + \\frac{1}{x}\\right) = x^2 + \\frac{1}{x^2}$, $x \\neq 0$, तो $f(x) =$",
+    options: ["$x^2$", "$x^2 - 1$", "$x^2 - 2$", "इनमें से कोई नहीं"],
+    correct: 2,
+    explanation: "$x^2 + \\frac{1}{x^2} = \\left(x + \\frac{1}{x}\\right)^2 - 2$, अतः $f(x) = x^2 - 2$।"
+  },
+  {
+    question: "$\\tan^{-1}(\\sqrt{3}) - \\sec^{-1}(-2) =$",
+    options: ["$\\frac{\\pi}{3}$", "$-\\frac{\\pi}{3}$", "$\\frac{2\\pi}{3}$", "$\\pi$"],
+    correct: 1,
+    explanation: "$\\tan^{-1}(\\sqrt{3}) = \\frac{\\pi}{3}$ और $\\sec^{-1}(-2) = \\frac{2\\pi}{3}$, इसलिए $\\frac{\\pi}{3} - \\frac{2\\pi}{3} = -\\frac{\\pi}{3}$।"
+  },
+  {
+    question: "$\\sin\\left\\{\\frac{\\pi}{2} - \\sin^{-1}\\left(-\\frac{\\sqrt{3}}{2}\\right)\\right\\} =$",
+    options: ["$\\frac{\\sqrt{3}}{2}$", "$1$", "$\\frac{1}{\\sqrt{2}}$", "$\\frac{1}{2}$"],
+    correct: 3,
+    explanation: "$\\sin\\left(\\frac{\\pi}{2} - \\theta\\right) = \\cos\\theta$, यहाँ $\\theta = -\\frac{\\pi}{3}$, अतः $\\cos\\left(-\\frac{\\pi}{3}\\right) = \\frac{1}{2}$।"
+  },
+  {
+    question: "$\\cos\\left\\{\\cos^{-1}\\left(-\\frac{\\sqrt{3}}{2}\\right) + \\frac{\\pi}{6}\\right\\} =$",
+    options: ["$1$", "$-1$", "$\\frac{\\sqrt{3}}{2}$", "$\\frac{1}{\\sqrt{2}}$"],
+    correct: 1,
+    explanation: "$\\cos^{-1}\\left(-\\frac{\\sqrt{3}}{2}\\right) = \\frac{5\\pi}{6}$, इसलिए $\\cos\\left(\\frac{5\\pi}{6} + \\frac{\\pi}{6}\\right) = \\cos(\\pi) = -1$।"
+  },
+  {
+    question: "$\\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right) + \\sin^{-1}\\left(\\frac{2y}{1+y^2}\\right) = \\quad (|x|<1, |y|<1)$",
+    options: ["$\\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$", "$\\frac{1}{2}\\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$", "$2\\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$", "$2\\tan^{-1}\\left(\\frac{2x+2y}{1-2xy}\\right)$"],
+    correct: 2,
+    explanation: "$2\\tan^{-1}x + 2\\tan^{-1}y = 2\\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$।"
+  },
+  {
+    question: "$\\cot^{-1}\\left(\\frac{\\sqrt{1-x^2}}{x}\\right) + \\cot^{-1}\\left(\\frac{x}{\\sqrt{1-x^2}}\\right) = \\quad (x \\in (0,1))$",
+    options: ["$1$", "$x$", "$\\frac{\\pi}{2}$", "$\\pi$"],
+    correct: 2,
+    explanation: "$\\cot^{-1}\\left(\\frac{x}{\\sqrt{1-x^2}}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{1-x^2}}{x}\\right)$, और $\\cot^{-1}\\theta + \\tan^{-1}\\theta = \\frac{\\pi}{2}$।"
+  },
+  {
+    question: "$\\sin\\left\\{2\\cos^{-1}\\left(-\\frac{3}{5}\\right)\\right\\} =$",
+    options: ["$\\frac{24}{25}$", "$\\frac{-24}{25}$", "$\\frac{-8}{25}$", "$\\frac{8}{25}$"],
+    correct: 1,
+    explanation: "माना $\\theta = \\cos^{-1}\\left(-\\frac{3}{5}\\right) \\implies \\cos\\theta = -\\frac{3}{5}, \\sin\\theta = \\frac{4}{5}$, अतः $\\sin 2\\theta = 2\\sin\\theta\\cos\\theta = -\\frac{24}{25}$।"
+  },
+  {
+    question: "$\\cos\\left(\\sin^{-1}\\frac{3}{5} + \\sin^{-1}\\frac{5}{13}\\right) =$",
+    options: ["$\\frac{63}{65}$", "$\\frac{33}{65}$", "$\\frac{-33}{65}$", "$\\frac{-63}{65}$"],
+    correct: 1,
+    explanation: "$\\cos(A+B) = \\frac{4}{5}\\cdot\\frac{12}{13} - \\frac{3}{5}\\cdot\\frac{5}{13} = \\frac{48-15}{65} = \\frac{33}{65}$।"
+  },
+  {
+    question: "$\\cot^{-1}\\left(-\\frac{1}{5}\\right) = \\theta \\implies \\sin\\theta =$",
+    options: ["$\\frac{5}{\\sqrt{26}}$", "$\\frac{5}{\\sqrt{24}}$", "$\\frac{-15}{\\sqrt{26}}$", "$\\frac{15}{\\sqrt{26}}$"],
+    correct: 0,
+    explanation: "$\\cot\\theta = -\\frac{1}{5}$ और $\\theta \\in (0, \\pi)$ में $\\sin\\theta > 0$ होता है, अतः $\\sin\\theta = \\frac{5}{\\sqrt{1^2+5^2}} = \\frac{5}{\\sqrt{26}}$।"
+  },
+  {
+    question: "यदि $\\begin{bmatrix} 2x & 4 \\end{bmatrix} \\begin{bmatrix} x \\\\ -8 \\end{bmatrix} = [0]$, तो $x =$",
+    options: ["$4$", "$-4$", "$16$", "(A) और (B) दोनों"],
+    correct: 3,
+    explanation: "$2x^2 - 32 = 0 \\implies x^2 = 16 \\implies x = 4$ या $-4$।"
+  },
+  {
+    question: "यदि $A = \\begin{bmatrix} ab & b^2 \\\\ -a^2 & -ab \\end{bmatrix}$, तो $A^2 =$",
+    options: ["$\\begin{bmatrix} 2ab & b^2+a^2 \\\\ a^2+b^2 & 2ab \\end{bmatrix}$", "$\\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix}$", "$\\begin{bmatrix} a & b \\\\ b & a \\end{bmatrix}$", "$\\begin{bmatrix} b(a+b) & b^2a^2 \\\\ -b^2a^2 & -b(a+b) \\end{bmatrix}$"],
+    correct: 1,
+    explanation: "आव्यूह गुणन करने पर सभी अवयव शून्य हो जाते हैं: $A^2 = O$।"
+  },
+  {
+    question: "यदि $2A + B + X = O$, जहाँ $A = \\begin{bmatrix} -1 & 2 \\\\ 3 & 4 \\end{bmatrix}$ और $B = \\begin{bmatrix} 3 & -2 \\\\ 1 & 5 \\end{bmatrix}$, तो $X =$",
+    options: ["$\\begin{bmatrix} -1 & 2 \\\\ 7 & 13 \\end{bmatrix}$", "$\\begin{bmatrix} 1 & 2 \\\\ 7 & 13 \\end{bmatrix}$", "$\\begin{bmatrix} -1 & -2 \\\\ -7 & -13 \\end{bmatrix}$", "इनमें से कोई नहीं"],
+    correct: 2,
+    explanation: "$X = -(2A + B) = -\\left(\\begin{bmatrix} -2 & 4 \\\\ 6 & 8 \\end{bmatrix} + \\begin{bmatrix} 3 & -2 \\\\ 1 & 5 \\end{bmatrix}\\right) = \\begin{bmatrix} -1 & -2 \\\\ -7 & -13 \\end{bmatrix}$।"
+  },
+  {
+    question: "$\\begin{bmatrix} 2x-y & 5 \\\\ 3 & y \\end{bmatrix} = \\begin{bmatrix} 6 & 5 \\\\ 3 & -2 \\end{bmatrix} \\implies x =$",
+    options: ["$-2$", "$2$", "$4$", "$-4$"],
+    correct: 1,
+    explanation: "$y = -2$ और $2x - (-2) = 6 \\implies 2x = 4 \\implies x = 2$।"
+  },
+  {
+    question: "यदि $A = \\begin{bmatrix} \\cos\\alpha & -\\sin\\alpha \\\\ \\sin\\alpha & \\cos\\alpha \\end{bmatrix}$, तो $A \\cdot A' =$",
+    options: ["$\\begin{bmatrix} \\cos 2\\alpha & \\sin 2\\alpha \\\\ \\sin 2\\alpha & \\cos 2\\alpha \\end{bmatrix}$", "$\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$", "$\\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix}$", "$\\begin{bmatrix} \\cos 2\\alpha & -\\sin 2\\alpha \\\\ \\sin 2\\alpha & \\cos 2\\alpha \\end{bmatrix}$"],
+    correct: 1,
+    explanation: "यह एक लांबिक आव्यूह है, इसलिए $A \\cdot A' = I = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$।"
+  },
+  {
+    question: "$A = \\begin{bmatrix} 1 & -1 \\\\ -1 & 1 \\end{bmatrix} \\implies A^3 =$",
+    options: ["$2A$", "$4A$", "$3A$", "$A$"],
+    correct: 1,
+    explanation: "$A^2 = \\begin{bmatrix} 2 & -2 \\\\ -2 & 2 \\end{bmatrix} = 2A$, अतः $A^3 = A^2 \\cdot A = 2A^2 = 4A$।"
+  },
+  {
+    question: "$\\begin{vmatrix} 1 & -1 \\\\ y & x \\end{vmatrix} + (x - y) =$",
+    options: ["$2x$", "$2x - 2y$", "$0$", "$x + 2y$"],
+    correct: 0,
+    explanation: "$(x + y) + (x - y) = 2x$।"
+  },
+  {
+    question: "$\\begin{vmatrix} x & 15 \\\\ 4 & 4x \\end{vmatrix} - \\begin{vmatrix} 4x & 4 \\\\ 5 & x \\end{vmatrix} =$",
+    options: ["$40$", "$-40$", "$80$", "$-80$"],
+    correct: 1,
+    explanation: "$(4x^2 - 60) - (4x^2 - 20) = -60 + 20 = -40$।"
+  },
+  {
+    question: "$\\begin{vmatrix} 1 & \\sqrt{3} & \\sqrt{3}+1 \\\\ 2 & 4 & 6 \\\\ 3 & 7 & 10 \\end{vmatrix} =$",
+    options: ["$\\sqrt{3} - 70$", "$0$", "$13 + 5\\sqrt{3}$", "$35$"],
+    correct: 1,
+    explanation: "यहाँ $C_3 = C_1 + C_2$ है, इसलिए संक्रिया $C_3 \\to C_3 - C_1 - C_2$ से सारणिक का मान $0$ हो जाता है।"
+  },
+  {
+    question: "यदि $7$ और $2$, समीकरण $\\begin{vmatrix} x & 3 & 7 \\\\ 2 & x & 2 \\\\ 7 & 6 & x \\end{vmatrix} = 0$ के दो मूल हों, तो तीसरा मूल होगा:",
+    options: ["$-9$", "$14$", "$\\frac{1}{2}$", "इनमें से कोई नहीं"],
+    correct: 0,
+    explanation: "विस्तार करने पर $x^2$ का गुणांक $0$ है, अतः मूलों का योग $= 0 \\implies 7 + 2 + \\alpha = 0 \\implies \\alpha = -9$।"
+  },
+  {
+    question: "$\\lambda \\begin{vmatrix} a & b \\\\ c & d \\end{vmatrix} =$",
+    options: ["$\\begin{vmatrix} \\lambda a & \\lambda b \\\\ \\lambda c & \\lambda d \\end{vmatrix}$", "$\\begin{vmatrix} \\lambda a & b \\\\ \\lambda c & d \\end{vmatrix}$", "$\\begin{vmatrix} \\lambda a & b \\\\ c & d \\end{vmatrix}$", "$\\begin{vmatrix} \\lambda a & b \\\\ \\lambda c & \\lambda d \\end{vmatrix}$"],
+    correct: 1,
+    explanation: "सारणिक के किसी एक पंक्ति या एक स्तंभ में ही अदिश $\\lambda$ से गुणा किया जाता है।"
+  },
+  {
+    question: "यदि $a, b, c$ समांतर श्रेणी में हों, तो $\\begin{vmatrix} x+1 & x+2 & x+a \\\\ x+2 & x+3 & x+b \\\\ x+3 & x+4 & x+c \\end{vmatrix} =$",
+    options: ["$3$", "$-3$", "$0$", "इनमें से कोई नहीं"],
+    correct: 2,
+    explanation: "$a, b, c$ समांतर श्रेणी में हैं तो $a + c = 2b$। संक्रिया $R_1 \\to R_1 + R_3 - 2R_2$ लगाने पर $R_1$ के सभी अवयव शून्य हो जाते हैं।"
+  },
+  {
+    question: "$\\begin{vmatrix} a & a & x \\\\ a & a & a \\\\ b & x & b \\end{vmatrix} = 0 \\implies x =$",
+    options: ["$a, -b$", "$-a, b$", "$a, b$", "$4a + 4b$"],
+    correct: 2,
+    explanation: "$R_1 \\to R_1 - R_2$ से $(x - a)(ax - ab) = 0 \\implies x = a, b$।"
+  },
+  {
+    question: "यदि $\\vec{OA} = 2\\vec{i} - \\vec{j} + \\vec{k}$, $\\vec{OB} = \\vec{i} - 3\\vec{j} - 5\\vec{k}$, तो $|\\vec{OA} \\times \\vec{OB}| =$",
+    options: ["$8\\vec{i} + 11\\vec{j} - 5\\vec{k}$", "$\\sqrt{210}$", "$\\sqrt{40}$", "$\\sin\\theta$"],
+    correct: 1,
+    explanation: "$\\vec{OA} \\times \\vec{OB} = 8\\vec{i} + 11\\vec{j} - 5\\vec{k}$, अतः मापांक $= \\sqrt{64 + 121 + 25} = \\sqrt{210}$।"
+  },
+  {
+    question: "$(\\vec{a} - \\vec{b}) \\times (\\vec{a} + \\vec{b}) =$",
+    options: ["$\\vec{a} \\times \\vec{b}$", "$2(\\vec{a} \\times \\vec{b})$", "$\\vec{a}^2 - \\vec{b}^2$", "$2\\vec{b} \\times \\vec{a}$"],
+    correct: 1,
+    explanation: "$\\vec{a}\\times\\vec{a} + \\vec{a}\\times\\vec{b} - \\vec{b}\\times\\vec{a} - \\vec{b}\\times\\vec{b} = 2(\\vec{a}\\times\\vec{b})$।"
+  },
+    {
+    question: "$\\left(\\vec{i} - \\frac{1}{2}\\vec{j} + 3\\vec{k}\\right) \\cdot \\left(2\\vec{i} + \\vec{j} - \\frac{1}{2}\\vec{k}\\right) =$",
+    options: ["$2$", "$4$", "$0$", "$1$"],
+    correct: 2,
+    explanation: "$1(2) + \\left(-\\frac{1}{2}\\right)(1) + 3\\left(-\\frac{1}{2}\\right) = 2 - \\frac{1}{2} - \\frac{3}{2} = 2 - 2 = 0$।"
+  },
+  {
+    question: "$(2\\vec{i} - 3\\vec{j} + 2\\vec{k}) \\cdot (\\vec{i} + 4\\vec{j} + 5\\vec{k}) =$",
+    options: ["$24$", "$4$", "$0$", "$-24$"],
+    correct: 2,
+    explanation: "$2(1) + (-3)(4) + 2(5) = 2 - 12 + 10 = 0$।"
+  },
+  {
+    question: "यदि $\\vec{a}$ और $\\vec{b}$ कोई दो सदिश हों, तो $(\\vec{a} \\times \\vec{b})^2 =$",
+    options: ["$(\\vec{a})^2(\\vec{b})^2 - (\\vec{a}\\cdot\\vec{b})^2$", "$(\\vec{a})^2(\\vec{b})^2 + (\\vec{a}\\cdot\\vec{b})^2$", "$(\\vec{a}\\cdot\\vec{b})^2$", "$(\\vec{a})^2(\\vec{b})^2$"],
+    correct: 0,
+    explanation: "लाग्रेंज सर्वसमिका (Lagrange's Identity) के अनुसार $|\\vec{a} \\times \\vec{b}|^2 = |\\vec{a}|^2|\\vec{b}|^2\\sin^2\\theta = |\\vec{a}|^2|\\vec{b}|^2(1 - \\cos^2\\theta) = (\\vec{a})^2(\\vec{b})^2 - (\\vec{a}\\cdot\\vec{b})^2$।"
+  },
+  {
+    question: "यदि $\\vec{a} = \\vec{i} - \\vec{j} + \\vec{k}$, $\\vec{b} = \\vec{i} + 2\\vec{j} - \\vec{k}$, $\\vec{c} = 3\\vec{i} + p\\vec{j} + 5\\vec{k}$ एकतलीय हों, तो $p =$",
+    options: ["$6$", "$-6$", "$2$", "$-2$"],
+    correct: 1,
+    explanation: "एकतलीय होने के लिए $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 0 \\implies \\begin{vmatrix} 1 & -1 & 1 \\\\ 1 & 2 & -1 \\\\ 3 & p & 5 \\end{vmatrix} = 0 \\implies 1(10+p) + 1(5+3) + 1(p-6) = 0 \\implies 2p + 12 = 0 \\implies p = -6$।"
+  },
+  {
+    question: "$|x\\vec{i}| + |y\\vec{j}| + |z\\vec{k}| =$",
+    options: ["$\\sqrt{x^2+y^2+z^2}$", "$\\sqrt{x+y+z}$", "$x^2+y^2+z^2$", "$x+y+z$"],
+    correct: 3,
+    explanation: "यहाँ $|x\\vec{i}| = |x|$, $|y\\vec{j}| = |y|$ और $|z\\vec{k}| = |z|$, अतः दिए गए विकल्पों के अनुसार योग $x+y+z$ (जब $x,y,z \\ge 0$)।"
+  },
+  {
+    question: "$\\vec{a}, \\vec{b}, \\vec{c}$ एकतलीय होंगे, यदि:",
+    options: ["$(\\vec{a}\\cdot\\vec{b})\\vec{c} = 0$", "$\\vec{a}\\cdot(\\vec{b}\\times\\vec{c}) = 0$", "$\\vec{a}\\times(\\vec{b}\\times\\vec{c}) = \\vec{0}$", "$\\vec{a}\\cdot(\\vec{b}+\\vec{c}) = 0$"],
+    correct: 1,
+    explanation: "तीन सदिशों के एकतलीय (Coplanar) होने की आवश्यक शर्त उनका अदिश त्रिक गुणनफल शून्य होना है: $\\vec{a}\\cdot(\\vec{b}\\times\\vec{c}) = 0$।"
+  },
+  {
+    question: "$\\frac{1}{|\\vec{i}| + |\\vec{j}| + |\\vec{k}|} =$",
+    options: ["$\\frac{1}{\\sqrt{3}}$", "$\\frac{1}{3}$", "$1$", "$\\sqrt{3}$"],
+    correct: 1,
+    explanation: "$|\\vec{i}| = 1, |\\vec{j}| = 1, |\\vec{k}| = 1$, इसलिए $\\frac{1}{1+1+1} = \\frac{1}{3}$।"
+  },
+  {
+    question: "$x$-अक्ष की दिक्-कोज्याएँ हैं:",
+    options: ["$x, 0, 0$", "$1, 0, 0$", "$0, 1, 0$", "$0, 0, 1$"],
+    correct: 1,
+    explanation: "$x$-अक्ष अपने से $0^\\circ$ तथा $y$ और $z$ अक्षों से $90^\\circ$ का कोण बनाती है, इसलिए दिक्-कोज्याएँ $(\\cos 0^\\circ, \\cos 90^\\circ, \\cos 90^\\circ) = (1, 0, 0)$।"
+  },
+  {
+    question: "$\\vec{i} + \\vec{j} + \\vec{k}$ की दिक्-कोज्याएँ हैं:",
+    options: ["$\\left(\\frac{1}{3}, \\frac{1}{3}, \\frac{1}{3}\\right)$", "$\\left(\\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}\\right)$", "$(\\sqrt{3}, \\sqrt{3}, \\sqrt{3})$", "$(1, 1, 1)$"],
+    correct: 1,
+    explanation: "दिक्-अनुपात $(1, 1, 1)$ और मापांक $\\sqrt{1^2+1^2+1^2} = \\sqrt{3}$ है, अतः दिक्-कोज्याएँ $\\left(\\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}\\right)$ होंगी।"
+  },
+  {
+    question: "यदि तल का समीकरण $x + 2y + 3z + 4 = 0$ हो, तो तल पर अभिलंब के दिक्-अनुपात हैं:",
+    options: ["$2, 3, 4$", "$1, 2, 4$", "$1, 2, 3$", "$\\frac{1}{4}, \\frac{1}{2}, \\frac{3}{2}$"],
+    correct: 2,
+    explanation: "तल $ax + by + cz + d = 0$ के अभिलंब के दिक्-अनुपात $(a, b, c)$ होते हैं, अतः यहाँ $(1, 2, 3)$ हैं।"
+  },
+  {
+    question: "$x$-अक्ष के समांतर तल का समीकरण है:",
+    options: ["$y = p$", "$x + z = p$", "$x = p$", "$x = 0$"],
+    correct: 0,
+    explanation: "$x$-अक्ष के समांतर तल के समीकरण में $x$ का गुणांक $0$ होता है। दिए गए विकल्पों में केवल $y = p$ में $x$ अनुपस्थित है।"
+  },
+  {
+    question: "मूलबिंदु से तल $3x + 4y - 5z = 25$ पर डाले गए लंब के पाद के नियामक हैं:",
+    options: ["$\\left(\\frac{3}{2}, 2, -\\frac{5}{2}\\right)$", "$(3, 4, 0)$", "$(6, 8, -10)$", "$(0, 0, -5)$"],
+    correct: 0,
+    explanation: "मूलबिंदु से अभिलंब के अनुपात में पाद बिंदु $(3k, 4k, -5k)$ तल को संतुष्ट करता है: $9k + 16k + 25k = 25 \\implies 50k = 25 \\implies k = \\frac{1}{2}$, अतः बिंदु $\\left(\\frac{3}{2}, 2, -\\frac{5}{2}\\right)$।"
+  },
+  {
+    question: "मूलबिंदु से किसी तल पर लंब का पाद बिंदु $(1, 1, 1)$ है, तो तल का समीकरण होगा:",
+    options: ["$x + y + z = 4\\sqrt{3}$", "$x + y + z = 3$", "$x + y + z = \\sqrt{3}$", "$x + 2y - z = 2$"],
+    correct: 1,
+    explanation: "अभिलंब के दिक्-अनुपात $(1, 1, 1)$ और तल बिंदु $(1, 1, 1)$ से जाता है: $1(x-1) + 1(y-1) + 1(z-1) = 0 \\implies x + y + z = 3$।"
+  },
+  {
+    question: "यदि बिंदुएँ $A(-1, 3, 2)$, $B(-4, 2, -2)$ और $C(5, 5, \\lambda)$ संरेख हों, तो $\\lambda =$",
+    options: ["$5$", "$7$", "$8$", "$10$"],
+    correct: 3,
+    explanation: "$\\vec{AB} = (-3, -1, -4)$ और $\\vec{AC} = (6, 2, \\lambda-2)$ समांतर हैं: $\\frac{6}{-3} = \\frac{\\lambda-2}{-4} \\implies -2 = \\frac{\\lambda-2}{-4} \\implies \\lambda - 2 = 8 \\implies \\lambda = 10$।"
+  },
+  {
+    question: "$x$-अक्ष का सदिश समीकरण है:",
+    options: ["$\\vec{r} = \\vec{i}$", "$\\vec{r} = \\vec{j} + \\vec{k}$", "$\\vec{r} = \\lambda\\vec{i}$", "इनमें से कोई नहीं"],
+    correct: 2,
+    explanation: "$x$-अक्ष मूलबिंदु $(0,0,0)$ से गुजरती है और दिशा सदिश $\\vec{i}$ है, अतः $\\vec{r} = \\lambda\\vec{i}$।"
+  },
+  {
+    question: "निम्नलिखित में कौन उद्देशीय फलन है?",
+    options: ["$Z = 2x + 3y$", "$x > 0$", "$y > 0$", "इनमें से कोई नहीं"],
+    correct: 0,
+    explanation: "रैखिक प्रोग्रामन समस्या (LPP) में जिस रैखिक फलन $Z = ax + by$ का अधिकतम या न्यूनतम मान निकालना होता है, उसे उद्देशीय फलन कहते हैं।"
+  },
+  {
+    question: "व्यवरोधों $x + y \\le 7, x \\ge 0, y \\ge 0$ के अंतर्गत $11x + 2y$ का अधिकतम मान है:",
+    options: ["$77$", "$14$", "$0$", "$-14$"],
+    correct: 0,
+    explanation: "कोणीय बिंदु $(0,0), (7,0), (0,7)$ हैं। $(7,0)$ पर अधिकतम मान $Z = 11(7) + 2(0) = 77$ प्राप्त होता है।"
+  },
+  {
+    question: "व्यवरोधों $x + y \\le 5, x \\ge 0, y \\ge 0$ के अंतर्गत $Z = 3x - 4y$ का न्यूनतम मान है:",
+    options: ["$0$", "$15$", "$-20$", "$20$"],
+    correct: 2,
+    explanation: "कोणीय बिंदु $(0,0), (5,0), (0,5)$ हैं। $(0,5)$ पर न्यूनतम मान $Z = 3(0) - 4(5) = -20$ है।"
+  },
+  {
+    question: "$\\int \\frac{dx}{\\sqrt{1 - 4x^2}} =$",
+    options: ["$\\sin^{-1}(2x) + K$", "$\\frac{1}{2}\\sin^{-1}(2x) + K$", "$2\\sin^{-1}(2x) + K$", "$\\frac{1}{2}\\sin^{-1}x + K$"],
+    correct: 1,
+    explanation: "माना $2x = t \\implies dx = \\frac{dt}{2}$। अतः $\\frac{1}{2}\\int \\frac{dt}{\\sqrt{1-t^2}} = \\frac{1}{2}\\sin^{-1}(2x) + K$।"
+  },
+  {
+    question: "$\\int \\frac{dx}{5x - 4} =$",
+    options: ["$\\log(5x - 4) + K$", "$\\frac{1}{5}\\log\\left(x - \\frac{4}{5}\\right) + K$", "$5\\log(5x - 4) + K$", "$-\\frac{1}{5}\\log(5x - 4) + K$"],
+    correct: 1,
+    explanation: "$\\int \\frac{dx}{5x-4} = \\frac{1}{5}\\log|5x-4| + C = \\frac{1}{5}\\log\\left|x - \\frac{4}{5}\\right| + K$ (जहाँ $K = C + \\frac{1}{5}\\log 5$)।"
+  },
+  {
+    question: "$\\int \\frac{x\\,dx}{1 + x^4} =$",
+    options: ["$\\frac{1}{2}\\log(1 + x^4) + K$", "$\\frac{1}{2}\\tan^{-1}(x^2) + K$", "$2\\tan^{-1}(x^2) + K$", "$\\tan^{-1}(x^2) + K$"],
+    correct: 1,
+    explanation: "माना $x^2 = t \\implies x\\,dx = \\frac{dt}{2}$। अतः $\\frac{1}{2}\\int \\frac{dt}{1+t^2} = \\frac{1}{2}\\tan^{-1}(x^2) + K$।"
+  },
+  {
+    question: "$\\int \\frac{x\\,dx}{\\sqrt{x^2 - a^2}} =$",
+    options: ["$2\\sqrt{x^2 - a^2} + K$", "$\\sqrt{x^2 - a^2} + K$", "$\\frac{1}{2}\\sqrt{x^2 - a^2} + K$", "$\\sin^{-1}\\frac{x}{a} + K$"],
+    correct: 1,
+    explanation: "माना $x^2 - a^2 = t \\implies 2x\\,dx = dt \\implies x\\,dx = \\frac{dt}{2}$। अतः $\\frac{1}{2}\\int t^{-1/2}\\,dt = \\sqrt{t} + K = \\sqrt{x^2 - a^2} + K$।"
+  },
+  {
+    question: "$\\int \\frac{e^x}{\\sqrt{1 - e^{2x}}}\\,dx =$",
+    options: ["$\\sin^{-1}(e^x) + K$", "$2\\sqrt{1 - e^{2x}} + K$", "$\\frac{1}{2}\\sin^{-1}(e^x) + K$", "$\\sin^{-1}(e^{2x}) + K$"],
+    correct: 0,
+    explanation: "माना $e^x = t \\implies e^x\\,dx = dt$। अतः $\\int \\frac{dt}{\\sqrt{1 - t^2}} = \\sin^{-1}(e^x) + K$।"
+  },
+  {
+    question: "$\\int \\log x\\,dx =$",
+    options: ["$x\\log x + K$", "$x\\log x - x + K$", "$\\log\\left(\\frac{x}{e}\\right)^x + K$", "(B) और (C) दोनों"],
+    correct: 3,
+    explanation: "खंडशः समाकलन से $\\int \\log x\\,dx = x\\log x - x + K = x(\\log x - \\log e) + K = \\log\\left(\\frac{x}{e}\\right)^x + K$।"
+  },
+  {
+    question: "$\\int e^x\\left(\\sqrt{x} + \\frac{1}{2\\sqrt{x}}\\right)dx =$",
+    options: ["$e^x \\cdot \\frac{1}{2\\sqrt{x}} + K$", "$e^x \\cdot \\sqrt{x} + K$", "$2e^x\\sqrt{x} + K$", "$\\frac{1}{2}e^x\\sqrt{x} + K$"],
+    correct: 1,
+    explanation: "सूत्र $\\int e^x[f(x) + f'(x)]\\,dx = e^x f(x) + K$ से, यहाँ $f(x) = \\sqrt{x}$ और $f'(x) = \\frac{1}{2\\sqrt{x}}$, अतः उत्तर $e^x\\sqrt{x} + K$।"
+  },
+    {
+    question: "$\\int_{0}^{1} \\frac{x^3}{1 + x^4}\\,dx =$",
+    options: ["$\\frac{1}{4}\\log 2$", "$4\\log 2$", "$\\frac{1}{4}\\log\\frac{1}{2}$", "$\\frac{1}{2}\\log 2$"],
+    correct: 0,
+    explanation: "माना $1 + x^4 = t \\implies x^3\\,dx = \\frac{dt}{4}$। सीमा $1$ से $2$ होने पर $\\frac{1}{4}[\\log t]_1^2 = \\frac{1}{4}\\log 2$।"
+  },
+  {
+    question: "$\\int \\frac{0!}{0! + 1!}\\,dx =$",
+    options: ["$x + K$", "$\\frac{1}{2}x + K$", "$2x + K$", "$K$"],
+    correct: 1,
+    explanation: "$0! = 1$ और $1! = 1$, इसलिए $\\int \\frac{1}{1+1}\\,dx = \\int \\frac{1}{2}\\,dx = \\frac{1}{2}x + K$।"
+  },
+  {
+    question: "$\\int (x^4 + 4x^3 + 6x^2 + 4x + 1)\\,dx =$",
+    options: ["$\\frac{x^5}{5} + x^4 + 2x^3 + 2x^2 + x + K$", "$\\frac{(x+1)^4}{4} + K$", "$\\frac{(x+1)^5}{5} + K$", "(A) और (C) दोनों"],
+    correct: 3,
+    explanation: "यहाँ $(x+1)^4 = x^4 + 4x^3 + 6x^2 + 4x + 1$, इसलिए समाकलन $\\frac{(x+1)^5}{5} + K$ और पदवार समाकलन दोनों ही सही हैं।"
+  },
+  {
+    question: "$\\int_{0}^{1} \\left[1 + {}^nC_1 x + {}^nC_2 x^2 + \\dots + {}^nC_n x^n\\right] dx =$",
+    options: ["$(1 + n)$", "$2^n$", "$\\frac{2^{n+1} - 1}{n - 1}$", "$\\frac{2^{n+1} - 1}{n + 1}$"],
+    correct: 3,
+    explanation: "द्विपद प्रमेय से यह $(1 + x)^n$ है। अतः $\\int_{0}^{1} (1 + x)^n\\,dx = \\left[\\frac{(1+x)^{n+1}}{n+1}\\right]_0^1 = \\frac{2^{n+1} - 1}{n + 1}$।"
+  },
+  {
+    question: "$\\int_{0}^{\\pi/2} \\frac{dx}{1 + \\tan^2 x} =$",
+    options: ["$0$", "$1$", "$\\frac{\\pi}{2}$", "$\\frac{\\pi}{4}$"],
+    correct: 3,
+    explanation: "$\\frac{1}{1+\\tan^2 x} = \\cos^2 x$। अतः $\\int_{0}^{\\pi/2} \\cos^2 x\\,dx = \\frac{\\pi}{4}$।"
+  },
+  {
+    question: "$\\int_{1}^{e^{37}} \\frac{\\pi \\sin(\\pi \\log x)}{x}\\,dx =$",
+    options: ["$1$", "$-1$", "$2$", "$-2$"],
+    correct: 2,
+    explanation: "माना $\\pi \\log x = t \\implies \\frac{\\pi}{x}\\,dx = dt$। सीमा $0$ से $37\\pi$ होने पर $[-\\cos t]_0^{37\\pi} = -(-1 - 1) = 2$।"
+  },
+  {
+    question: "$\\int_{0}^{\\pi} \\frac{dx}{a^2 - 2a\\cos x + 1} = \\quad (0 < a < 1)$",
+    options: ["$\\frac{\\pi}{1 - a^2}$", "$\\frac{\\pi}{a^2 - 1}$", "$\\frac{2\\pi}{a^2 - 1}$", "$\\frac{3\\pi}{4}$"],
+    correct: 0,
+    explanation: "$0 < a < 1$ के लिए मानक समाकलन परिणाम $\\frac{\\pi}{1 - a^2}$ होता है।"
+  },
+  {
+    question: "$\\lim_{n\\to\\infty} \\sum_{r=1}^{n} \\frac{n + r}{n^2 + r^2} =$",
+    options: ["$\\frac{\\pi}{4} - \\frac{1}{2}\\log 2$", "$\\frac{\\pi}{4} + \\frac{1}{2}\\log 2$", "$\\frac{\\pi}{4} + \\log 2$", "$\\frac{\\pi}{2} + \\frac{1}{2}\\log 2$"],
+    correct: 1,
+    explanation: "$\\int_{0}^{1} \\frac{1+x}{1+x^2}\\,dx = [\\tan^{-1}x]_0^1 + \\frac{1}{2}[\\log(1+x^2)]_0^1 = \\frac{\\pi}{4} + \\frac{1}{2}\\log 2$।"
+  },
+  {
+    question: "$\\int_{-\\pi/2}^{\\pi/2} \\cos x\\,dx =$",
+    options: ["$-2$", "$2$", "$0$", "$1$"],
+    correct: 1,
+    explanation: "$\\cos x$ सम फलन है: $2\\int_{0}^{\\pi/2} \\cos x\\,dx = 2[\\sin x]_0^{\\pi/2} = 2(1 - 0) = 2$।"
+  },
+  {
+    question: "$\\int_{1}^{3} x^2\\,dx =$",
+    options: ["$26$", "$\\frac{26}{3}$", "$-\\frac{26}{3}$", "$\\frac{13}{3}$"],
+    correct: 1,
+    explanation: "$\\left[\\frac{x^3}{3}\\right]_1^3 = \\frac{27 - 1}{3} = \\frac{26}{3}$।"
+  },
+  {
+    question: "$\\int \\frac{1}{x^2} e^{-\\frac{1}{x}}\\,dx =$",
+    options: ["$-e^{-\\frac{1}{x}} + K$", "$e^{-\\frac{1}{x}} + K$", "$-\\frac{e^{-\\frac{1}{x}}}{x} + K$", "$\\frac{e^{-\\frac{1}{x}}}{x} + K$"],
+    correct: 1,
+    explanation: "माना $-\\frac{1}{x} = t \\implies \\frac{1}{x^2}\\,dx = dt$। अतः $\\int e^t\\,dt = e^{-\\frac{1}{x}} + K$।"
+  },
+  {
+    question: "यदि $P(A) = \\frac{3}{5}, P(B) = \\frac{7}{10}$ तथा $P(A \\cup B) = \\frac{9}{10}$, तो $P(A/B) =$",
+    options: ["$\\frac{10}{35}$", "$\\frac{4}{7}$", "$\\frac{2}{5}$", "$\\frac{4}{14}$"],
+    correct: 1,
+    explanation: "$P(A\\cap B) = \\frac{6}{10} + \\frac{7}{10} - \\frac{9}{10} = \\frac{4}{10} = \\frac{2}{5}$। अतः $P(A/B) = \\frac{P(A\\cap B)}{P(B)} = \\frac{4/10}{7/10} = \\frac{4}{7}$।"
+  },
+  {
+    question: "यदि $P(A) = \\frac{3}{5}, P(B) = \\frac{7}{10}$ तथा $P(A \\cup B) = \\frac{9}{10}$, तो $P(B/A) =$",
+    options: ["$\\frac{2}{5}$", "$\\frac{2}{3}$", "$\\frac{4}{7}$", "$\\frac{2}{7}$"],
+    correct: 1,
+    explanation: "$P(B/A) = \\frac{P(A\\cap B)}{P(A)} = \\frac{2/5}{3/5} = \\frac{2}{3}$।"
+  },
+  {
+    question: "यदि $P(A) = \\frac{3}{5}, P(B) = \\frac{7}{10}$ तथा $P(A \\cup B) = \\frac{9}{10}$, तो $P(A \\cap B) =$",
+    options: ["$\\frac{22}{10}$", "$\\frac{2}{5}$", "$\\frac{1}{5}$", "$\\frac{4}{5}$"],
+    correct: 1,
+    explanation: "$P(A\\cap B) = P(A) + P(B) - P(A\\cup B) = \\frac{3}{5} + \\frac{7}{10} - \\frac{9}{10} = \\frac{4}{10} = \\frac{2}{5}$।"
+  },
+    {
+    question: "$\\int_{0}^{\\pi/4} \\log(1 + \\tan x)\\,dx =$",
+    options: ["$\\frac{\\pi}{4}$", "$\\frac{\\pi}{4}\\log 2$", "$\\frac{\\pi}{8}\\log 2$", "$0$"],
+    correct: 2,
+    explanation: "प्रगुण $I = \\int_0^{\\pi/4} \\log\\left(1 + \\tan(\\frac{\\pi}{4}-x)\\right)dx = \\int_0^{\\pi/4} \\log\\left(\\frac{2}{1+\\tan x}\\right)dx$ से $2I = \\frac{\\pi}{4}\\log 2 \\implies I = \\frac{\\pi}{8}\\log 2$।"
+  },
+  {
+    question: "$\\int_{-a}^{a} \\frac{\vert{}x\vert{}}{x}\\,dx =$",
+    options: ["$0$", "$2a$", "$\\frac{2a^3}{3}$", "$-2a$"],
+    correct: 0,
+    explanation: "फलन $f(x) = \\frac{\vert{}x\vert{}}{x}$ एक विषम (odd) फलन है, इसलिए $\\int_{-a}^{a} \\frac{\vert{}x\vert{}}{x}\\,dx = 0$।"
+  },
+  {
+    question: "$\\int_{-\\pi}^{\\pi} (\\sin^{61} x + x^{123})\\,dx =$",
+    options: ["$2\\pi$", "$0$", "$\\frac{\\pi}{2}$", "$\\frac{\\pi}{124}$"],
+    correct: 1,
+    explanation: "$\\sin^{61} x$ और $x^{123}$ दोनों विषम फलन हैं, इसलिए इनका योग भी विषम होगा और निश्चित समाकलन $0$ होगा।"
+  },
+  {
+    question: "$\\int_{-1}^{1} \\log\\left(x + \\sqrt{x^2 + 1}\\right) dx =$",
+    options: ["$\\log\\frac{1}{2}$", "$\\log 2$", "$\\frac{1}{2}\\log 2$", "$0$"],
+    correct: 3,
+    explanation: "फलन $f(x) = \\log(x + \\sqrt{x^2+1})$ एक विषम फलन है ($f(-x) = -f(x)$), अतः समाकलन का मान $0$ है।"
+  },
+  {
+    question: "$\\int_{0}^{\\pi/2} \\log\\cos x\\,dx =$",
+    options: ["$\\frac{\\pi}{2}\\log 2$", "$-\\frac{\\pi}{2}\\log 2$", "$-\\frac{\\pi}{2}\\log\\frac{\\pi}{2}$", "$-\\frac{1}{2}\\log\\pi$"],
+    correct: 1,
+    explanation: "यह एक मानक निश्चित समाकलन परिणाम है: $\\int_0^{\\pi/2} \\log\\cos x\\,dx = -\\frac{\\pi}{2}\\log 2$।"
+  },
+  {
+    question: "$\\int_{0}^{\\pi/2} \\log(\\tan x)\\,dx =$",
+    options: ["$\\frac{\\pi}{2}$", "$0$", "$\\pi$", "$\\frac{\\pi}{4}$"],
+    correct: 1,
+    explanation: "प्रगुण $I = \\int_0^{\\pi/2} \\log(\\cot x)\\,dx$ जोड़ने पर $2I = \\int_0^{\\pi/2} \\log(\\tan x \\cdot \\cot x)\\,dx = \\int_0^{\\pi/2} \\log 1\\,dx = 0 \\implies I = 0$।"
+  },
+  {
+    question: "$\\frac{d}{dx}\\left[\\cos^{-1}\\left(\\frac{x^2 - 1}{x^2 + 1}\\right)\\right] =$",
+    options: ["$\\frac{2}{1 + x^2}$", "$\\frac{-2}{1 + x^2}$", "$\\frac{2x}{1 + x^2}$", "$\\frac{-2x}{1 + x^2}$"],
+    correct: 1,
+    explanation: "यहाँ $\\cos^{-1}\\left(\\frac{x^2-1}{x^2+1}\\right) = \\pi - \\cos^{-1}\\left(\\frac{1-x^2}{1+x^2}\\right) = \\pi - 2\\tan^{-1}x$, जिसका अवकलन $-\\frac{2}{1+x^2}$ है।"
+  },
+  {
+    question: "$\\frac{d}{dx}\\left[\\sin^{-1}(3x - 4x^3)\\right] =$",
+    options: ["$\\frac{-3}{\\sqrt{1 - x^2}}$", "$\\frac{3}{\\sqrt{1 - x^2}}$", "$\\frac{4}{\\sqrt{1 - x^2}}$", "$\\frac{1}{3\\sqrt{1 - x^2}}$"],
+    correct: 1,
+    explanation: "$\\sin^{-1}(3x - 4x^3) = 3\\sin^{-1}x$, अतः इसका अवकलन $\\frac{3}{\\sqrt{1 - x^2}}$ होगा।"
+  },
+  {
+    question: "$\\frac{d}{dx}\\left[\\log x^3 + 3x\\log x + 3\\right] =$",
+    options: ["$\\frac{1}{x^3} + 3 + 3\\log x$", "$\\frac{3}{x} + 3 + \\log x$", "$3\\left[\\frac{1}{x} + \\log x + 1\\right]$", "$\\frac{3}{x} + 3\\log x + 1$"],
+    correct: 2,
+    explanation: "$\\frac{d}{dx}(3\\log x + 3x\\log x + 3) = \\frac{3}{x} + 3(1 + \\log x) + 0 = 3\\left[\\frac{1}{x} + \\log x + 1\\right]$।"
+  },
+  {
+    question: "$\\frac{d}{dx}\\left[\\sin^{-1}x + \\cos^{-1}x + \\sin^2 x\\right] =$",
+    options: ["$\\frac{\\pi}{2} + \\sin 2x$", "$\\sin 2x$", "$\\cos 2x$", "$-\\sin 2x$"],
+    correct: 1,
+    explanation: "$\\sin^{-1}x + \\cos^{-1}x = \\frac{\\pi}{2}$ (अचर), इसलिए $\\frac{d}{dx}\\left(\\frac{\\pi}{2} + \\sin^2 x\\right) = 0 + 2\\sin x\\cos x = \\sin 2x$।"
+  },
+  {
+    question: "$\\frac{d}{dx}\\left[e^{2x} + 2e^x + 1\\right] =$",
+    options: ["$(e^x + 1)^2$", "$2(e^x + 1)$", "$2e^{2x} + 2e^x$", "$\\frac{e^{2x}}{2} + 2e^x$"],
+    correct: 2,
+    explanation: "सीधे अवकलन करने पर $\\frac{d}{dx}(e^{2x}) + 2\\frac{d}{dx}(e^x) + \\frac{d}{dx}(1) = 2e^{2x} + 2e^x$।"
+  },
+  {
+    question: "$\\frac{d}{dx}\\left[\\lim_{n\\to 1} \\frac{x^n + 1}{x + 1}\\right] =$",
+    options: ["$1$", "$\\frac{1}{2}$", "$\\frac{n}{2}$", "$0$"],
+    correct: 3,
+    explanation: "$n \\to 1$ रखने पर $\\frac{x^1 + 1}{x + 1} = 1$, और अचर पद $1$ का अवकलन $0$ होता है।"
+  },
+  {
+    question: "अवकल समीकरण $x\\,dy + y\\,dx = 0$ का हल है:",
+    options: ["$\\frac{x^2}{2} + \\frac{y^2}{2} = K$", "$xy = K$", "$\\frac{x^2}{2} + y^2 = K$", "$x + y = K$"],
+    correct: 1,
+    explanation: "$x\\,dy + y\\,dx = d(xy) = 0$, दोनों ओर समाकलन करने पर $xy = K$ प्राप्त होता है।"
+  },
+  {
+    question: "अवकल समीकरण $\\frac{dy}{dx} + \\frac{1}{x}\\tan y = \\frac{1}{x^2}\\tan y \\cdot \\sin y$ का समाकलन गुणक है:",
+    options: ["$-\\frac{1}{x}$", "$x$", "$\\frac{1}{x}$", "$-x$"],
+    correct: 2,
+    explanation: "$\\frac{1}{\\sin y \\tan y}$ से भाग देकर $\\frac{1}{\\sin y} = v$ रखने पर रैखिक रूप $\\frac{dv}{dx} - \\frac{1}{x}v = -\\frac{1}{x^2}$ बनता है, अतः $IF = e^{\\int -\\frac{1}{x}dx} = e^{-\\log x} = \\frac{1}{x}$।"
+  },
+  {
+    question: "अवकल समीकरण $\\frac{dy}{dx} + x\\sin 2y = x^3\\cos^2 y$ का समाकलन गुणक है:",
+    options: ["$e^x$", "$e^{x^2}$", "$e^{\\frac{x^2}{2}}$", "$e^{2x^2}$"],
+    correct: 1,
                     },
                     "हिंदी – दिगंत भाग 2": COMMON_HINDI_DIGANT,
                     "अंग्रेजी – Rainbow Part 2": COMMON_ENGLISH_RAINBOW
