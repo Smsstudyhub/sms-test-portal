@@ -2669,6 +2669,71 @@
     question: "अवकल समीकरण $\\frac{dy}{dx} + x\\sin 2y = x^3\\cos^2 y$ का समाकलन गुणक है:",
     options: ["$e^x$", "$e^{x^2}$", "$e^{\\frac{x^2}{2}}$", "$e^{2x^2}$"],
     correct: 1,
+    explanation: "$\\cos^2 y$ से भाग देकर $\\tan y = v$ रखने पर $\\frac{dv}{dx} + 2xv = x^3$ बनता है, अतः $IF = e^{\\int 2x\\,dx} = e^{x^2}$।"
+  },
+  {
+    question: "अवकल समीकरण $\\frac{x\\,dy - y\\,dx}{xy} = 0$ का हल है:",
+    options: ["$x = Ky$", "$\\frac{x^2}{2} - \\frac{y^2}{2} = K$", "$\\log x = Ky$", "$xy^2 = \\log K$"],
+    correct: 0,
+    explanation: "$\\frac{dy}{y} - \\frac{dx}{x} = 0 \\implies \\log x - \\log y = \\log K \\implies \\frac{x}{y} = K \\implies x = Ky$।"
+  },
+  {
+    question: "$\\frac{d}{dx}\\left[\\lim_{x\\to a} \\frac{x^n - a^n}{x - a}\\right] =$",
+    options: ["$na^{n-1}$", "$nx^{n-1}$", "$1$", "$0$"],
+    correct: 3,
+    explanation: "सीमा का मान $na^{n-1}$ एक अचर (constant) राशि है, इसलिए $x$ के सापेक्ष इसका अवकलन $0$ होगा।"
+  },
+  {
+    question: "$\\frac{d}{dx}\\left[\\log\\{\\cos^2 x \\cdot x^4\\}\\right] =$",
+    options: ["$-2\\tan x + 4x^3$", "$-2\\tan x + \\frac{4}{x}$", "$2\\tan x + \\frac{4}{x}$", "$-\\tan x + \\frac{1}{x^4}$"],
+    correct: 1,
+    explanation: "$\\log(\\cos^2 x \\cdot x^4) = 2\\log(\\cos x) + 4\\log x$, अवकलन करने पर $-2\\tan x + \\frac{4}{x}$ मिलता है।"
+  },
+  {
+    question: "यदि $x^2 y^3 = (x + y)^5 \\implies \\frac{dy}{dx} =$",
+    options: ["$-\\frac{x}{y}$", "$\\frac{x}{y}$", "$-\\frac{y}{x}$", "$\\frac{y}{x}$"],
+    correct: 3,
+    explanation: "दोनों ओर $\\log$ लेकर अवकलन करने पर $\\frac{2}{x} + \\frac{3}{y}\\frac{dy}{dx} = \\frac{5}{x+y}\\left(1 + \\frac{dy}{dx}\\right)$, जिसे हल करने पर $\\frac{dy}{dx} = \\frac{y}{x}$ आता है।"
+  },
+  {
+    question: "$\\frac{d}{dx}\\left[({}^nC_0 + {}^nC_n)x\\right] =$",
+    options: ["$1$", "$0$", "$2$", "$-2$"],
+    correct: 2,
+    explanation: "${}^nC_0 = 1$ और ${}^nC_n = 1$, इसलिए $\\frac{d}{dx}[(1 + 1)x] = \\frac{d}{dx}(2x) = 2$।"
+  },
+  {
+    question: "$\\frac{d}{dx}\\left[x^2 \\cdot 0! + 2x \\cdot 0! + 1\\right] =$",
+    options: ["$0$", "$(x+1)^2$", "$2(x+1)$", "$1$"],
+    correct: 2,
+    explanation: "$0! = 1$, अतः $\\frac{d}{dx}(x^2 + 2x + 1) = 2x + 2 = 2(x + 1)$।"
+  },
+  {
+    question: "$\\frac{d}{dx}[\\log_9 x] =$",
+    options: ["$\\frac{1}{x}$", "$\\frac{\\log x}{\\log 9}$", "$\\frac{1}{x\\log_e 9}$", "$\\frac{1}{9x}$"],
+    correct: 2,
+    explanation: "आधार परिवर्तन सूत्र से $\\log_9 x = \\frac{\\log_e x}{\\log_e 9}$, जिसका अवकलन $\\frac{1}{x\\log_e 9}$ है।"
+  },
+  {
+    question: "$\\int [\\log_y x \\cdot \\log_x y]\\,dz =$",
+    options: ["$x + K$", "$y + K$", "$z + K$", "$xyz + K$"],
+    correct: 2,
+    explanation: "$\\log_y x \\cdot \\log_x y = 1$, इसलिए $\\int 1\\,dz = z + K$।"
+  },
+  {
+    question: "$\\frac{d}{dx}(1 + 2 + 3 + \\dots + n) =$",
+    options: ["$\\frac{n(n+1)}{2}$", "$1$", "$0$", "$\\frac{1}{2}(2n+1)$"],
+    correct: 2,
+    explanation: "$1 + 2 + 3 + \\dots + n = \\frac{n(n+1)}{2}$ एक अचर (constant) राशि है, अतः $x$ के सापेक्ष इसका अवकलन $0$ है।"
+  },
+  {
+    question: "$\\frac{d}{dx}\\left[\\pi - \\sin^{-1}x - \\cos^{-1}x\\right] =$",
+    options: ["$\\frac{\\pi}{2}$", "$1$", "$0$", "$-2$"],
+    correct: 2,
+    explanation: "$\\pi - (\\sin^{-1}x + \\cos^{-1}x) = \\pi - \\frac{\\pi}{2} = \\frac{\\pi}{2}$, जो अचर है, इसलिए इसका अवकलन $0$ होगा।"
+  }
+]
+                    },
+                    "हिंदी – दिगंत भाग 2": COMMON_HINDI_DIGANT,
                     },
                     "हिंदी – दिगंत भाग 2": COMMON_HINDI_DIGANT,
                     "अंग्रेजी – Rainbow Part 2": COMMON_ENGLISH_RAINBOW
